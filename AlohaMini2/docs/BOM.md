@@ -14,7 +14,7 @@ AlohaMini2 follows the same Client/Host architecture as LeKiwi:
 | Item | Spec | Qty | Unit ($) | Buy (US) | Unit (¥) | Buy (CN) |
 |------|------|----:|---------:|----------|--------:|----------|
 | Servo — STS-3215 (wheel) | ST-3215-C018, 12V, 1/345 gear | 3 | $15.97 | [Alibaba](https://www.alibaba.com/product-detail/Lerobot-360-Degree-Smart-Servo-for_1601563310522.html) | ¥110 | [Taobao](https://e.tb.cn/h.64H9u3maGWzIp5Q?tk=T5liexkG6Yz) |
-| Servo — STS-3095 (lift) | ST-3095-C002, 12V, 95 kg·cm | 1 | $50.37 | [Alibaba](https://www.alibaba.com/product-detail/FEETECH-STS3095-12V-95KG-servo-AI_1601045980686.html) | ¥345 | [Taobao](https://item.taobao.com/item.htm?abbucket=18&id=764857479703) |
+| Servo — STS-3095 (lift) | ST-3095-C002, 12V, 95 kg·cm | 1 | $50.37 | [Alibaba](https://www.alibaba.com/product-detail/FEETECH-STS3095-12V-95KG-servo-AI_1601045980686.html) | ¥320 | [Taobao](https://e.tb.cn/h.jCTQ5xvwakXiewq?tk=vFz26o1QBPE) |
 | Omni wheel | 127 mm (74A) | 3 | $40 | [omniawheel.com](https://www.omniawheel.com/) | ¥289 | [Taobao](http://e.tb.cn/h.R5jm5Xlk56vjQRJ) |
 | Aluminum extrusion (T-frame) | 20×40×2 mm, L=400 mm *(or print `O_T_Connector_Cross_Bar.stl`)* | 1 | ~$1.50 | — | ¥10 | — |
 | Steel pin (chassis) | Φ12×80 mm *(or print `O_Chassis_Dowel_Pin_12_80.stl`)* | 3 | ~$0.50 | Amazon | ¥3.28 | [Taobao](https://e.tb.cn/h.ivppuOirL8K8zsH?tk=IKNy5kRfNCm) |
@@ -45,7 +45,7 @@ Each arm: **6+1 DoF, 52 cm reach, 1 kg payload** — based on AM-ARM200.
 | Item | Spec | Qty | Unit ($) | Buy (US) | Unit (¥) | Buy (CN) |
 |------|------|----:|---------:|----------|--------:|----------|
 | Servo — STS-3215 | ST-3215-C018, 12V, 1/345 gear | 8 | $15.97 | [Alibaba](https://www.alibaba.com/product-detail/Lerobot-360-Degree-Smart-Servo-for_1601563310522.html) | ¥110 | [Taobao](https://e.tb.cn/h.64H9u3maGWzIp5Q?tk=T5liexkG6Yz) |
-| Servo — STS-3095 | ST-3095-C002, 12V, 95 kg·cm | 6 | $50.37 | [Alibaba](https://www.alibaba.com/product-detail/FEETECH-STS3095-12V-95KG-servo-AI_1601045980686.html) | ¥345 | [Taobao](https://item.taobao.com/item.htm?abbucket=18&id=764857479703) |
+| Servo — STS-3095 | ST-3095-C002, 12V, 95 kg·cm | 6 | $50.37 | [Alibaba](https://www.alibaba.com/product-detail/FEETECH-STS3095-12V-95KG-servo-AI_1601045980686.html) | ¥320 | [Taobao](https://e.tb.cn/h.jCTQ5xvwakXiewq?tk=vFz26o1QBPE) |
 | Hex socket screw M3×10 | 100-pack | 2 packs | — | — | ¥6 | [Taobao](https://e.tb.cn/h.R0nMFj8y9riNyJl?tk=HNii5rHz4NJ) |
 | Heat-set insert | M3×5×4 | 1 pack | — | Amazon | ¥5 | [Taobao](https://item.taobao.com/item.htm?id=809241671998) |
 | Servo extension cable | SCS 3-pin, 26 cm | 12 | $0.43 | [AliExpress](https://www.aliexpress.com/item/1005008074862037.html) | ¥3 | [Taobao](https://item.taobao.com/item.htm?id=616460581906) |
