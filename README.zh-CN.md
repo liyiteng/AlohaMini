@@ -85,7 +85,7 @@ AlohaMini2 的硬件 CAD 文件、URDF 和软件均已开源。
 - **一秒标定** — 双臂摆到 Home 位后，按一次回车即可同时标定。
 - **[ROS 2](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/zh-CN/ros2.md)** — 使用 [Joy-Con 遥操作](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/zh-CN/ros2.md#joy-con-遥操)，查看实时相机画面，或用 MoveIt 规划机械臂运动。
 - **[仿真](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/zh-CN/simulation.md)** — 支持 MuJoCo、EmbodiChain、ManiSkill 和 RoboTwin，涵盖物理仿真、任务开发、数据集生成和 Sim-to-Real 研究。
-- **[训练与部署](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/zh-CN/training.md#策略选择)** — 用自己采集的示范数据训练 ACT、Diffusion Policy、SmolVLA 或 π0.5。除了本地推理，部分策略还支持[云端 GPU 推理](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/zh-CN/training.md#云端推理)。
+- **[训练与部署](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/zh-CN/training.md#策略选择)** — 支持 40 多种策略的训练与微调，包括 AM-ACT、π0.5、GR00T N1.7、LingBot-VLA 2.0、FastWAM 和 Spirit v1.5。支持本地推理，部分策略还支持[云端 GPU 推理](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/zh-CN/training.md#云端推理)。
 - **[AlohaMini-Bench 真机评测](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/zh-CN/benchmark.md)** — 在 AlohaMini2 Pro 上对比不同策略的表现。评测覆盖桌面抓放、擦白板等 6 项任务，包含 36 张通用题卡和 4 张语言指令题卡。
 
 ## 产品系列

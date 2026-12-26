@@ -95,7 +95,7 @@ Both options support teleoperation, data collection, training, and evaluation. Y
 - **One-second calibration** — with both arms in the home pose, press Enter to calibrate them together.
 - **[ROS 2](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/ros2.md)** — teleoperate with [Joy-Cons](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/ros2.md#joy-con-teleoperation), stream camera feeds, and plan arm movements with MoveIt.
 - **[Simulation](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/simulation.md)** — supports MuJoCo, EmbodiChain, ManiSkill, and RoboTwin for physics simulation, task development, dataset generation, and sim-to-real research.
-- **[Training and deployment](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/training.md#policy-selection)** — train ACT, Diffusion Policy, SmolVLA, or π0.5 on your demonstrations. Run inference locally or [on a cloud GPU](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/training.md#cloud-inference) for supported policies.
+- **[Training and deployment](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/training.md#policy-selection)** — train or fine-tune 40+ policies, including AM-ACT, π0.5, GR00T N1.7, LingBot-VLA 2.0, FastWAM, and Spirit v1.5. Run inference locally or [on a cloud GPU](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/training.md#cloud-inference) for supported policies.
 - **[AlohaMini-Bench](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/benchmark.md)** — compare policies on AlohaMini2 Pro across six tasks, from pick-and-place to whiteboard wiping, with 36 standard tests and 4 language-conditioned tests.
 
 
