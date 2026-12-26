@@ -1,21 +1,13 @@
-# Software (LeRobot Integration)
+# AlohaMini Software
 
+[Compare the two software options](../README.md#choose-your-software) or go directly to the guide for your workflow.
 
-AlohaMini’s LeRobot integration is maintained in a separate repository:
+## [AlohaMini Framework](https://github.com/AlohaMini/alohamini-framework)
 
+1. [Install the PC and Raspberry Pi environments](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/install.md).
+2. [Calibrate the arms, start the Host, and record demonstrations](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/alohamini.md).
+3. [Train and evaluate a policy](https://github.com/AlohaMini/alohamini-framework/blob/main/docs/training.md).
 
-- **lerobot_alohamini:** https://github.com/liyiteng/lerobot_alohamini
+## [LeRobot integration](https://github.com/liyiteng/lerobot_alohamini)
 
-
-This repository is the **single source of truth** for AlohaMini software support (installation, configuration, teleop, dataset recording, etc.).
-
-
-## Recommended workflow
-
-
-Please follow the instructions in `lerobot_alohamini`:
-
-
-1. Clone and install `lerobot_alohamini`
-2. Configure your robot / ports as described there
-3. Run teleoperation / data collection / evaluation from that repo
+Follow the [`lerobot_alohamini` README](https://github.com/liyiteng/lerobot_alohamini#readme) for installation, robot configuration, teleoperation, data collection, and training with Hugging Face LeRobot.
